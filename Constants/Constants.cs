@@ -1,0 +1,33 @@
+namespace ArchiveService.Constants;
+
+public static class Constants
+{
+    public static class ExitCodes
+    {
+        public const int Success = 0;
+        public const int StartupFailed = 1;
+    }
+
+    public static class ConnectionCheckConfig
+    {
+        public const int TimeoutSeconds = 5;
+    }
+
+    public static class Collections
+    {
+        public const string TelemetryPackets = "telemetry_packets";
+    }
+
+    public static class SettingsMessages
+    {
+        public const string MongoSettingsMissing = "Mongo settings are missing: ConnectionString and Database are required.";
+        public const string InvalidSettings = "Service stopped, invalid settings: {Reason}";
+    }
+
+    public static class ConnectionMessages
+    {
+        public const string MongoConnected = "MongoDB connected: database {Database}.";
+        public const string MongoFailed = "MongoDB connection failed, database {Database}: {Error}";
+        public const string MongoCollectionMissing = "MongoDB database {Database} has no {Collection} collection. Check the name, or run create-indexes.js.";
+    }
+}
